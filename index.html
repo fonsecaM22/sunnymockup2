@@ -1,0 +1,773 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunny House Cafe — Breakfast, Brunch &amp; Lunch in Naples, FL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-amber': '#F59E0B',
+        'brand-cream': '#FFFBF0',
+        'brand-butter': '#FEF7E0',
+        'brand-espresso': '#292524',
+        'brand-mahogany': '#8B4513',
+        'accent': '#F59E0B',
+        'on-accent': '#292524',
+        'primary': '#8B4513',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FEF7E0',
+        'on-primary-container': '#292524',
+        'secondary': '#B45309',
+        'on-secondary': '#FFFFFF',
+        'surface': '#FFFBF0',
+        'on-surface': '#292524',
+        'surface-container-low': '#FEF7E0',
+        'surface-container': '#F7EBD0',
+        'surface-container-high': '#EFE0BF',
+        'on-surface-variant': '#57534E',
+        'outline': '#A8A29E',
+        'outline-variant': '#E7DEC8',
+        'success': '#2E6F40',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Poppins:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Sticky Header -->
+    <header class="sticky top-0 z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 h-20 flex items-center justify-between gap-3 md:gap-6">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-2.5 md:gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+          <span class="inline-flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded bg-surface-container-low border border-outline-variant text-primary transition-transform duration-state-change group-hover:scale-105 shrink-0" aria-hidden="true">
+            <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="9" r="3.5" class="text-accent" stroke="currentColor" fill="currentColor" fill-opacity="0.2"></circle>
+              <path d="M12 2v1.5M5.6 4.6l1.1 1.1M18.4 4.6l-1.1 1.1M3 10h1.5M19.5 10H21"></path>
+              <path d="M4 13.5L12 7.5l8 6v6.5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-6.5z"></path>
+              <path d="M9.5 20v-4.5a2.5 2.5 0 0 1 5 0V20"></path>
+            </svg>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-surface leading-none" data-design-text-token="title-lg">Sunny House Cafe</span>
+            <span class="hidden sm:block font-label text-label-sm text-on-surface-variant tracking-wider uppercase" data-design-text-token="label-sm">Naples, Florida</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
+          <a href="#home" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="#about" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">About</a>
+          <a href="#menu" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Menu</a>
+          <a href="#contact" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <!-- Right CTA & Mobile Menu Toggle -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <!-- COMPONENT: button-header-cta -->
+          <a href="#order" data-component-id="button-header-cta" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-5 py-2.5 bg-accent text-on-accent rounded font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg">Order Now</span>
+          </a>
+
+          <!-- COMPONENT: button-icon (mobile toggle) -->
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-outline-variant bg-surface text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-menu" class="hidden md:hidden border-t border-outline-variant bg-surface px-5 py-4">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-3">
+          <a href="#home" class="py-2 font-label text-label-lg text-on-surface hover:text-primary border-b border-outline-variant">Home</a>
+          <a href="#about" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-primary border-b border-outline-variant">About</a>
+          <a href="#menu" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-primary border-b border-outline-variant">Menu</a>
+          <a href="#contact" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-primary">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home" class="flex-1">
+
+      <!-- 2. Cinematic Hero Section -->
+      <section class="relative w-full overflow-hidden border-b border-outline-variant">
+        <div class="relative min-h-[540px] lg:min-h-[620px] flex items-center">
+          <!-- Full-bleed Culinary Photography -->
+          <img src="unnamed.jpeg" alt="Sunny House Cafe sunlit brunch spread with golden Belgian waffles, fresh berries, cast-iron skillet, and artisan coffee" class="absolute inset-0 w-full h-full object-cover">
+          <!-- Warm Espresso Gradient Scrim for Legibility -->
+          <div class="absolute inset-0 bg-gradient-to-r from-brand-espresso/90 via-brand-espresso/70 to-brand-espresso/35" aria-hidden="true"></div>
+
+          <div class="relative z-10 max-w-7xl mx-auto px-5 md:px-8 py-16 lg:py-24 w-full">
+            <div class="max-w-2xl flex flex-col gap-6">
+              <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded bg-surface/15 backdrop-blur-sm border border-surface/25 text-brand-cream">
+                <span class="material-symbols-outlined text-brand-amber text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">wb_sunny</span>
+                <span class="font-label text-label-sm tracking-wider uppercase" data-design-text-token="label-sm">Naples Breakfast, Brunch &amp; Lunch · Opening 2025</span>
+              </div>
+
+              <!-- COMPONENT: typography-display -->
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-brand-cream text-balance">Featured Menu</h1>
+
+              <p class="font-body text-body-lg text-brand-butter text-pretty max-w-xl" data-design-text-token="body-lg">
+                Get a taste of what&#39;s coming! Here are some of our signature dishes that will make your mornings brighter and your afternoons delicious.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <!-- COMPONENT: button-accent -->
+                <a href="#order" data-component-id="button-accent" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-accent text-on-accent rounded font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-cream focus-visible:ring-offset-2">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-lg">Order Now</span>
+                </a>
+
+                <!-- COMPONENT: button-secondary-glass -->
+                <a href="#menu" data-component-id="button-secondary-glass" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-surface/15 backdrop-blur-sm text-brand-cream border border-brand-cream/40 rounded font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-cream">
+                  <span data-design-text-token="label-lg">Explore Signature Dishes</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trust Indicators Bar Underneath Hero -->
+        <div class="bg-surface-container-low border-t border-outline-variant">
+          <div class="max-w-7xl mx-auto px-5 md:px-8 py-4 flex flex-wrap items-center justify-between gap-4">
+            <div class="flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-primary text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">award_star</span>
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Best Breakfast and Lunch Restaurant in town</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-6 text-on-surface-variant">
+              <div class="flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-secondary text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+                <span class="font-body text-body-sm" data-design-text-token="body-sm">Made Fresh Daily</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-secondary text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">diversity_1</span>
+                <span class="font-body text-body-sm" data-design-text-token="body-sm">Family-Owned in Naples</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-secondary text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">schedule</span>
+                <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">Daily · 7:00 AM – 3:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Signature Menu Showcase (Breakfast, Brunch & Lunch Best Sellers) -->
+      <section id="menu" class="py-16 lg:py-24 bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-5 md:px-8 flex flex-col gap-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-outline-variant pb-8">
+            <div class="flex flex-col gap-3 max-w-xl">
+              <span class="font-label text-label-sm text-primary uppercase tracking-wider" data-design-text-token="label-sm">Breakfast · Brunch · Lunch</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                Signature House Favorites
+              </h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                From golden morning classics to hearty downtown lunch plates, every dish is crafted to order from scratch.
+              </p>
+            </div>
+
+            <!-- Interactive Category Filter Tabs -->
+            <div role="tablist" aria-label="Menu Categories" class="inline-flex flex-wrap items-center gap-2 bg-surface-container-low p-1.5 rounded border border-outline-variant self-start md:self-auto">
+              <button type="button" role="tab" aria-selected="true" data-filter="all" class="menu-tab px-4 py-2 rounded font-label text-label-lg bg-primary text-on-primary transition-colors duration-state-change">
+                All Favorites
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-filter="breakfast" class="menu-tab px-4 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+                Breakfast &amp; Brunch
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-filter="lunch" class="menu-tab px-4 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+                Lunch Plates
+              </button>
+            </div>
+          </div>
+
+          <!-- Asymmetrical Editorial Grid: 2 Featured Top + 3 Below -->
+          <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-6 gap-6 items-stretch">
+
+            <!-- Item 1: Chicken & Waffle (spans 3 cols on md+) -->
+            <article data-category="breakfast" data-component-id="card-featured" data-component-type="card" data-component-variant="elevated" class="menu-card md:col-span-3 bg-surface border border-outline-variant rounded-md overflow-hidden flex flex-col group transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+              <div class="aspect-[4/3] overflow-hidden bg-surface-container-low relative">
+                <img src="waffle.jpeg" alt="Crispy buttermilk Chicken and Waffle with maple syrup and honey butter" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+                <span class="absolute top-4 left-4 px-3 py-1 rounded bg-surface/95 border border-outline-variant font-label text-label-sm text-primary" data-design-text-token="label-sm">House Best Seller</span>
+              </div>
+              <div class="p-6 flex flex-col gap-2.5 flex-1">
+                <header class="flex items-center justify-between gap-4">
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Chicken &amp; Waffle</h3>
+                  <span class="font-mono text-mono-sm text-primary tabular-nums shrink-0" data-design-text-token="mono-sm">$17.50</span>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Crispy buttermilk-brined chicken breast served atop a golden Belgian waffle with whipped honey butter and warm pure maple syrup.
+                </p>
+              </div>
+            </article>
+
+            <!-- Item 2: Sunny Skillet (spans 3 cols on md+) -->
+            <article data-category="breakfast" data-component-id="card-featured" data-component-type="card" data-component-variant="elevated" class="menu-card md:col-span-3 bg-surface border border-outline-variant rounded-md overflow-hidden flex flex-col group transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+              <div class="aspect-[4/3] overflow-hidden bg-surface-container-low relative">
+                <img src="skillet.jpeg" alt="The Sunny Skillet with farm-fresh eggs, roasted potatoes, and avocado" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+                <span class="absolute top-4 left-4 px-3 py-1 rounded bg-surface/95 border border-outline-variant font-label text-label-sm text-primary" data-design-text-token="label-sm">Breakfast Signature</span>
+              </div>
+              <div class="p-6 flex flex-col gap-2.5 flex-1">
+                <header class="flex items-center justify-between gap-4">
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Sunny Skillet</h3>
+                  <span class="font-mono text-mono-sm text-primary tabular-nums shrink-0" data-design-text-token="mono-sm">$16.00</span>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Sizzling cast-iron skillet layered with herb-roasted breakfast potatoes, sweet bell peppers, caramelized onions, two sunny-side eggs, and fresh avocado.
+                </p>
+              </div>
+            </article>
+
+            <!-- Item 3: Buttermilk Pancakes & Berries (spans 2 cols on md+) -->
+            <article data-category="breakfast" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="menu-card md:col-span-2 bg-surface border border-outline-variant rounded-md overflow-hidden flex flex-col group transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+              <div class="aspect-[4/3] overflow-hidden bg-surface-container-low">
+                <img src="pancakes.jpeg" alt="Stack of golden buttermilk pancakes with fresh strawberries, blueberries, and maple syrup" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-6 flex flex-col gap-2 flex-1">
+                <header class="flex items-center justify-between gap-4">
+                  <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Berry Buttermilk Pancakes</h3>
+                  <span class="font-mono text-mono-sm text-primary tabular-nums shrink-0" data-design-text-token="mono-sm">$14.50</span>
+                </header>
+                <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Three griddle-kissed buttermilk pancakes crowned with seasonal strawberries, blueberries, and whipped sweet cream butter.
+                </p>
+              </div>
+            </article>
+
+            <!-- Item 4: Rib Eye Steak Lunch (spans 2 cols on md+) -->
+            <article data-category="lunch" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="menu-card md:col-span-2 bg-surface border border-outline-variant rounded-md overflow-hidden flex flex-col group transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+              <div class="aspect-[4/3] overflow-hidden bg-surface-container-low">
+                <img src="steak.jpeg" alt="Seared Rib Eye Steak Lunch with herb compound butter and roasted fingerling potatoes" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-6 flex flex-col gap-2 flex-1">
+                <header class="flex items-center justify-between gap-4">
+                  <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Rib Eye Steak Lunch</h3>
+                  <span class="font-mono text-mono-sm text-primary tabular-nums shrink-0" data-design-text-token="mono-sm">$24.00</span>
+                </header>
+                <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Pan-seared prime rib eye finished with roasted garlic herb butter, crispy fingerling potatoes, and charred broccolini.
+                </p>
+              </div>
+            </article>
+
+            <!-- Item 5: Mediterranean Bowl (spans 2 cols on md+) -->
+            <article data-category="lunch" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="menu-card md:col-span-2 bg-surface border border-outline-variant rounded-md overflow-hidden flex flex-col group transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+              <div class="aspect-[4/3] overflow-hidden bg-surface-container-low">
+                <img src="bowl.jpeg" alt="Mediterranean Bowl with herb-grilled chicken, quinoa, feta, olives, and fresh vegetables" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-6 flex flex-col gap-2 flex-1">
+                <header class="flex items-center justify-between gap-4">
+                  <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Mediterranean Bowl</h3>
+                  <span class="font-mono text-mono-sm text-primary tabular-nums shrink-0" data-design-text-token="mono-sm">$16.50</span>
+                </header>
+                <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Herb-marinated grilled chicken over warm quinoa with crisp cucumber, Kalamata olives, crumbled feta, and bright lemon-tahini dressing.
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Services / Offerings Section ("Ready to order") -->
+      <section id="order" class="py-16 lg:py-20 bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-5 md:px-8">
+          <div class="bg-surface border border-outline-variant rounded-md p-8 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 flex flex-col gap-3">
+              <span class="font-label text-label-sm text-primary uppercase tracking-wider" data-design-text-token="label-sm">Pickup &amp; Local Delivery</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                Ready to order
+              </h2>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-xl" data-design-text-token="body-lg">
+                Hungry for these delicious dishes? Order now for pickup or delivery!
+              </p>
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col sm:flex-row lg:justify-end items-stretch sm:items-center gap-4">
+              <!-- COMPONENT: button-with-icon -->
+              <button id="open-order-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-2 px-7 py-4 bg-accent text-on-accent rounded font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                <span data-design-text-token="label-lg">Order Now</span>
+              </button>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="tel:2397343957" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-4 bg-surface text-on-surface border border-outline-variant rounded font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">call</span>
+                <span data-design-text-token="label-lg">Call for Takeout</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Our Story Section -->
+      <section id="about" class="py-16 lg:py-24 bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-5 md:px-8 flex flex-col gap-16">
+          <!-- Asymmetrical Story Split -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            <div class="lg:col-span-6">
+              <div class="aspect-[4/3] rounded-md overflow-hidden border border-outline-variant bg-surface-container-low">
+                <img src="story.jpeg" alt="Warm sunlit interior of Sunny House Cafe in Naples with oak tables and open kitchen pass" class="w-full h-full object-cover">
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 flex flex-col gap-5">
+              <span class="font-label text-label-sm text-primary uppercase tracking-wider" data-design-text-token="label-sm">Family-Owned · Naples, Florida</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                Our Story
+              </h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+                Sunny House Cafe was born from a simple dream: to create a warm, welcoming space where neighbors become friends and every meal feels like a hug from home. Opening in 2025, we&#39;re bringing fresh, homemade breakfast and lunch to the heart of Naples.
+              </p>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+                Our kitchen is filled with the aroma of freshly made pancakes, perfectly seasoned omelets, and hearty sandwiches crafted with love. We believe that great food brings people together, and we can&#39;t wait to be part of your daily routine.
+              </p>
+            </div>
+          </div>
+
+          <!-- Four Main Pillars -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-outline-variant">
+            <div class="p-6 md:p-8 border-r border-b border-outline-variant bg-surface flex flex-col gap-3">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">favorite</span>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Made with Love</h3>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Every dish is prepared with care and the finest ingredients.
+              </p>
+            </div>
+
+            <div class="p-6 md:p-8 border-r border-b border-outline-variant bg-surface flex flex-col gap-3">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">groups</span>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Community First</h3>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                We&#39;re more than a cafe - we&#39;re your neighborhood gathering place.
+              </p>
+            </div>
+
+            <div class="p-6 md:p-8 border-r border-b border-outline-variant bg-surface flex flex-col gap-3">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">eco</span>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Fresh Daily</h3>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Everything is made fresh daily with locally sourced ingredients.
+              </p>
+            </div>
+
+            <div class="p-6 md:p-8 border-r border-b border-outline-variant bg-surface flex flex-col gap-3">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">bolt</span>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Quick Service</h3>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Fast, friendly service for dine-in, takeout, and delivery.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Contact & Catering Section -->
+      <section id="contact" class="py-16 lg:py-24 bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-5 md:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+          <!-- Left Column: Direct Contact Channels & Socials -->
+          <div class="lg:col-span-6 flex flex-col gap-8">
+            <div class="flex flex-col gap-3">
+              <span class="font-label text-label-sm text-primary uppercase tracking-wider" data-design-text-token="label-sm">Naples Hospitality</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                Get in Touch
+              </h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+                We&#39;d love to hear from you! Whether you have questions about our menu, want updates on our opening, or just want to say hello, we&#39;re here for you.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <!-- COMPONENT: card-action (Phone) -->
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-5">
+                <div class="flex flex-col gap-2">
+                  <header class="flex items-center gap-2.5">
+                    <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">call</span>
+                    <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Questions?</h3>
+                  </header>
+                  <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                    Have questions about our menu, catering options, or opening timeline? Give us a call!
+                  </p>
+                </div>
+                <footer>
+                  <a href="tel:2397343957" class="inline-flex items-center gap-2 font-label text-label-lg text-primary hover:text-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Call (239) 734-3957</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </article>
+
+              <!-- COMPONENT: card-action (Email) -->
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-5">
+                <div class="flex flex-col gap-2">
+                  <header class="flex items-center gap-2.5">
+                    <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">mail</span>
+                    <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Email Us</h3>
+                  </header>
+                  <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                    Prefer email? Send us a message and we&#39;ll get back to you as soon as possible.
+                  </p>
+                </div>
+                <footer>
+                  <a href="mailto:hello@sunnyhouse.cafe" class="inline-flex items-center gap-2 font-label text-label-lg text-primary hover:text-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Send Email</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </article>
+            </div>
+
+            <!-- Contact Page Link & Social Links -->
+            <div class="flex flex-wrap items-center justify-between gap-4 pt-2 border-t border-outline-variant">
+              <a href="#contact" class="inline-flex items-center gap-2 font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Visit Our Contact Page</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a>
+
+              <div class="flex items-center gap-3">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Sunny House Cafe on Instagram" class="inline-flex items-center gap-2 px-3.5 py-2 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-sm hover:bg-surface-container transition-colors duration-state-change">
+                  <svg class="w-4 h-4 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                  <span>Instagram</span>
+                </a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Sunny House Cafe on Facebook" class="inline-flex items-center gap-2 px-3.5 py-2 rounded border border-outline-variant bg-surface text-on-surface font-label text-label-sm hover:bg-surface-container transition-colors duration-state-change">
+                  <svg class="w-4 h-4 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                  </svg>
+                  <span>Facebook</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Catering Contact Form -->
+          <div class="lg:col-span-6 bg-surface border border-outline-variant rounded-md p-6 md:p-8 flex flex-col gap-6">
+            <div class="flex flex-col gap-1.5 border-b border-outline-variant pb-4">
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Catering &amp; Private Events</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                Planning a Naples office brunch, family celebration, or weekend gathering? Tell us about your event.
+              </p>
+            </div>
+
+            <form id="catering-form" class="flex flex-col gap-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Full Name</span>
+                  <input type="text" required placeholder="Claire Bennett" class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-sm text-on-surface placeholder:text-outline focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary transition-colors duration-state-change">
+                </label>
+
+                <!-- COMPONENT: input-field-icon -->
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Email Address</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">mail</span>
+                    <input type="email" required placeholder="claire@naplesevents.com" inputmode="email" class="w-full rounded border border-outline-variant bg-surface pl-10 pr-3.5 py-2.5 font-body text-body-sm text-on-surface placeholder:text-outline focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary transition-colors duration-state-change">
+                  </div>
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Event Date</span>
+                  <input type="date" class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-sm text-on-surface focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary transition-colors duration-state-change">
+                </label>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Estimated Guests</span>
+                  <input type="number" min="10" placeholder="25" class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-sm text-on-surface placeholder:text-outline focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary transition-colors duration-state-change">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Menu Preferences &amp; Notes</span>
+                <textarea rows="3" placeholder="Tell us which breakfast or lunch platters you are interested in..." class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-sm text-on-surface placeholder:text-outline focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary transition-colors duration-state-change"></textarea>
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-primary text-on-primary rounded font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2">
+                  <span data-design-text-token="label-lg">Send Catering Inquiry</span>
+                </button>
+                <span id="catering-status" class="hidden font-body text-body-sm text-success" role="status">Thank you! Our catering team will reach out within 24 hours.</span>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 10. Footer -->
+    <footer class="bg-brand-espresso text-brand-cream border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-5 md:px-8 py-14 grid grid-cols-1 md:grid-cols-12 gap-10">
+
+        <!-- Brand & Description -->
+        <div class="md:col-span-4 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-brand-amber text-on-accent" aria-hidden="true">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="9" r="3"></circle>
+                <path d="M4 13.5L12 7.5l8 6v6.5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-6.5z"></path>
+              </svg>
+            </span>
+            <span class="font-headline text-title-lg text-brand-cream" data-design-text-token="title-lg">Sunny House Cafe</span>
+          </div>
+          <p class="font-body text-body-sm text-brand-butter/80 text-pretty max-w-xs" data-design-text-token="body-sm">
+            A family-owned breakfast, brunch, and lunch gathering place in the heart of Naples, Florida. Made fresh daily with love.
+          </p>
+          <div class="flex items-center gap-3 pt-1">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 rounded border border-brand-cream/20 flex items-center justify-center text-brand-cream hover:bg-brand-amber hover:text-on-accent hover:border-brand-amber transition-colors duration-state-change">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 rounded border border-brand-cream/20 flex items-center justify-center text-brand-cream hover:bg-brand-amber hover:text-on-accent hover:border-brand-amber transition-colors duration-state-change">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Services Column -->
+        <div class="md:col-span-2 flex flex-col gap-3">
+          <h4 class="font-label text-label-sm text-brand-amber uppercase tracking-wider" data-design-text-token="label-sm">Services</h4>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-brand-butter/85">
+            <li><a href="#order" class="hover:text-brand-amber transition-colors duration-state-change">Dine-In Brunch</a></li>
+            <li><a href="#order" class="hover:text-brand-amber transition-colors duration-state-change">Online Pickup</a></li>
+            <li><a href="#order" class="hover:text-brand-amber transition-colors duration-state-change">Local Delivery</a></li>
+            <li><a href="#contact" class="hover:text-brand-amber transition-colors duration-state-change">Event Catering</a></li>
+          </ul>
+        </div>
+
+        <!-- Company Column -->
+        <div class="md:col-span-3 flex flex-col gap-3">
+          <h4 class="font-label text-label-sm text-brand-amber uppercase tracking-wider" data-design-text-token="label-sm">Company</h4>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-brand-butter/85">
+            <li><a href="#home" class="hover:text-brand-amber transition-colors duration-state-change">Home</a></li>
+            <li><a href="#about" class="hover:text-brand-amber transition-colors duration-state-change">Our Story</a></li>
+            <li><a href="#menu" class="hover:text-brand-amber transition-colors duration-state-change">Featured Menu</a></li>
+            <li><a href="#contact" class="hover:text-brand-amber transition-colors duration-state-change">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Column -->
+        <div class="md:col-span-3 flex flex-col gap-3">
+          <h4 class="font-label text-label-sm text-brand-amber uppercase tracking-wider" data-design-text-token="label-sm">Contact</h4>
+          <ul class="flex flex-col gap-2.5 font-body text-body-sm text-brand-butter/85">
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-brand-amber text-body-md" aria-hidden="true">location_on</span>
+              <span>Naples, Florida</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-brand-amber text-body-md" aria-hidden="true">call</span>
+              <a href="tel:2397343957" class="font-mono text-mono-sm hover:text-brand-amber transition-colors duration-state-change">(239) 734-3957</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-brand-amber text-body-md" aria-hidden="true">mail</span>
+              <a href="mailto:hello@sunnyhouse.cafe" class="hover:text-brand-amber transition-colors duration-state-change">hello@sunnyhouse.cafe</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="border-t border-brand-cream/15">
+        <div class="max-w-7xl mx-auto px-5 md:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 font-body text-body-sm text-brand-butter/70">
+          <span>© 2025 Sunny House Cafe. All rights reserved.</span>
+          <span>Best Breakfast and Lunch Restaurant in Naples, FL</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Lightweight Order Preview Modal -->
+  <div id="order-modal" class="hidden fixed inset-0 z-50 bg-brand-espresso/60 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="order-modal-title">
+    <div class="bg-surface border border-outline-variant rounded-md max-w-md w-full p-6 md:p-8 flex flex-col gap-5">
+      <div class="flex items-start justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="font-label text-label-sm text-primary uppercase tracking-wider">Sunny House Cafe</span>
+          <h3 id="order-modal-title" class="font-headline text-headline-md text-on-surface">Order Pickup or Delivery</h3>
+        </div>
+        <button id="close-order-btn" type="button" aria-label="Close order modal" class="inline-flex items-center justify-center w-9 h-9 rounded border border-outline-variant text-on-surface hover:bg-surface-container-low">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p class="font-body text-body-sm text-on-surface-variant">
+        Select how you would like to enjoy your meal today in Naples.
+      </p>
+      <div class="grid grid-cols-2 gap-3">
+        <button type="button" class="order-mode-btn p-4 rounded border border-primary bg-surface-container-low text-left flex flex-col gap-1">
+          <span class="font-title text-title-md text-on-surface">Pickup</span>
+          <span class="font-body text-body-sm text-on-surface-variant">Ready in 15–20 min</span>
+        </button>
+        <button type="button" class="order-mode-btn p-4 rounded border border-outline-variant bg-surface text-left flex flex-col gap-1 hover:bg-surface-container-low">
+          <span class="font-title text-title-md text-on-surface">Delivery</span>
+          <span class="font-body text-body-sm text-on-surface-variant">Naples local delivery</span>
+        </button>
+      </div>
+      <a href="tel:2397343957" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-accent text-on-accent rounded font-label text-label-lg hover:-translate-y-0.5 transition-transform duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+        <span>Call (239) 734-3957 to Order</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Mobile menu toggle
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', function () {
+          var isHidden = mobileMenu.classList.toggle('hidden');
+          mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+      }
+
+      // Menu category filtering
+      var tabs = document.querySelectorAll('.menu-tab');
+      var cards = document.querySelectorAll('.menu-card');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var filter = tab.getAttribute('data-filter');
+          tabs.forEach(function (t) {
+            var active = t === tab;
+            t.setAttribute('aria-selected', String(active));
+            t.classList.toggle('bg-primary', active);
+            t.classList.toggle('text-on-primary', active);
+            t.classList.toggle('text-on-surface-variant', !active);
+          });
+          cards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            var show = filter === 'all' || cat === filter;
+            card.classList.toggle('hidden', !show);
+          });
+        });
+      });
+
+      // Catering form feedback
+      var form = document.getElementById('catering-form');
+      var status = document.getElementById('catering-status');
+      if (form && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          status.classList.remove('hidden');
+          form.reset();
+        });
+      }
+
+      // Order modal
+      var openOrderBtn = document.getElementById('open-order-btn');
+      var closeOrderBtn = document.getElementById('close-order-btn');
+      var orderModal = document.getElementById('order-modal');
+      if (openOrderBtn && orderModal) {
+        openOrderBtn.addEventListener('click', function () {
+          orderModal.classList.remove('hidden');
+        });
+      }
+      if (closeOrderBtn && orderModal) {
+        closeOrderBtn.addEventListener('click', function () {
+          orderModal.classList.add('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
